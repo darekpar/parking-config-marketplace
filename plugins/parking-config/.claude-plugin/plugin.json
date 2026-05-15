@@ -1,0 +1,9 @@
+{
+  "name": "parking-config",
+  "description": "Interactive parking tariff configuration assistant. Interviews you one question at a time and generates correct PPML, MPP, and CWT configuration files for Parkeon/Flowbird and EasyPark systems.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Darek Partyka",
+    "email": "darek.partyka@arrive.com"
+  }
+}

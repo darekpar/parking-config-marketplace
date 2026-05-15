@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "parking-local",
+  "version": "1.0.0",
+  "description": "Local parking configuration skills for Arrive/EasyPark — generates PPML, MPP, and CWT config files.",
+  "owner": {
+    "name": "Darek Partyka",
+    "email": "darek.partyka@arrive.com"
+  },
+  "plugins": [
+    {
+      "name": "parking-config",
+      "description": "Interactive parking tariff configuration assistant. Interviews you one question at a time and generates correct PPML, MPP, and CWT configuration files for Parkeon/Flowbird and EasyPark systems.",
+      "source": "./plugins/parking-config",
+      "category": "operations"
+    }
+  ]
+}
